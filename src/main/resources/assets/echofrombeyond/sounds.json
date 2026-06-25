@@ -1,0 +1,47 @@
+{
+  "whisper": {
+    "subtitle": "subtitle.echofrombeyond.whisper",
+    "sounds": [
+      {
+        "name": "echofrombeyond:whisper",
+        "stream": false
+      }
+    ]
+  },
+  "distant_step": {
+    "subtitle": "subtitle.echofrombeyond.distant_step",
+    "sounds": [
+      {
+        "name": "echofrombeyond:distant_step",
+        "stream": false
+      }
+    ]
+  },
+  "glitch": {
+    "subtitle": "subtitle.echofrombeyond.glitch",
+    "sounds": [
+      {
+        "name": "echofrombeyond:glitch",
+        "stream": false
+      }
+    ]
+  },
+  "echo_scream": {
+    "subtitle": "subtitle.echofrombeyond.echo_scream",
+    "sounds": [
+      {
+        "name": "echofrombeyond:echo_scream",
+        "stream": false
+      }
+    ]
+  },
+  "static_noise": {
+    "subtitle": "subtitle.echofrombeyond.static_noise",
+    "sounds": [
+      {
+        "name": "echofrombeyond:static_noise",
+        "stream": false
+      }
+    ]
+  }
+}

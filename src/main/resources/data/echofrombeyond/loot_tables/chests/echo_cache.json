@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "echofrombeyond:echo_fragment",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "echofrombeyond:distorted_diary",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "echofrombeyond:broken_tape",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "echofrombeyond:old_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "echofrombeyond:signal_compass",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

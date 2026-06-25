@@ -1,0 +1,23 @@
+КАК СОБРАТЬ EchoFromBeyond.jar (Minecraft 1.16.5 Forge mod)
+===========================================================
+
+Это мод для Minecraft 1.16.5 на Forge 36.2.42 (ForgeGradle 5.1).
+Сборка требует JDK + интернет (скачиваются Minecraft, Forge, mappings).
+
+1. Установите JDK 8 (рекомендуется для 1.16.5):
+   https://adoptium.net/temurin/releases/?version=8
+   Проверка:  java -version   и   javac -version
+
+2. Откройте терминал в папке EchoFromBeyond/ (где лежит build.gradle).
+
+3. Соберите. Если установлен Gradle:
+      gradle wrapper --gradle-version 7.5.1
+      gradle build
+   Либо через wrapper (после генерации wrapper):
+      ./gradlew build         (Windows: gradlew.bat build)
+
+4. Готовый jar появится здесь:
+      build/libs/EchoFromBeyond-1.16.5-1.0.0.jar
+
+5. Скопируйте его в папку .minecraft/mods (нужен установленный
+   Minecraft Forge 1.16.5).

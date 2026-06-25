@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "echofrombeyond:block/echo_altar"
+    }
+  }
+}

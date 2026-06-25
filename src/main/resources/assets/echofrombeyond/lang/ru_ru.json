@@ -1,0 +1,12 @@
+{
+  "item.echofrombeyond.echo_fragment": "Фрагмент Эха",
+  "item.echofrombeyond.distorted_diary": "Искажённый дневник",
+  "item.echofrombeyond.broken_tape": "Сломанная кассета",
+  "item.echofrombeyond.old_key": "Старый ключ",
+  "item.echofrombeyond.signal_compass": "Сигнальный компас",
+  "block.echofrombeyond.corrupted_stone": "Искажённый камень",
+  "block.echofrombeyond.echo_altar": "Алтарь Эха",
+  "block.echofrombeyond.static_block": "Статический блок",
+  "entity.echofrombeyond.the_echo": "Эхо",
+  "itemGroup.echofrombeyond": "Echo From Beyond"
+}

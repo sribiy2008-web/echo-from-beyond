@@ -1,0 +1,12 @@
+{
+  "item.echofrombeyond.echo_fragment": "Echo Fragment",
+  "item.echofrombeyond.distorted_diary": "Distorted Diary",
+  "item.echofrombeyond.broken_tape": "Broken Tape",
+  "item.echofrombeyond.old_key": "Old Key",
+  "item.echofrombeyond.signal_compass": "Signal Compass",
+  "block.echofrombeyond.corrupted_stone": "Corrupted Stone",
+  "block.echofrombeyond.echo_altar": "Echo Altar",
+  "block.echofrombeyond.static_block": "Static Block",
+  "entity.echofrombeyond.the_echo": "The Echo",
+  "itemGroup.echofrombeyond": "Echo From Beyond"
+}
